@@ -1,0 +1,16 @@
+# Secrets
+pull-secret.txt
+
+# Runtime artifacts
+install-dir/
+.upi-state.env
+.ipi-efs-state.env
+.cheapest_region
+.openshift_install*
+
+# Logs
+timing.log*
+*-results.log
+
+# Binaries
+*.tar.gz
